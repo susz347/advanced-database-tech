@@ -1,0 +1,10 @@
+# System files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Office temporary files
+~$*.pptx
+~$*.docx
+~$*.xlsx
+*.tmp
